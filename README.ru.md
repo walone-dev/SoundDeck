@@ -13,7 +13,7 @@
 
 <br/>
 
-<img src="docs/preview.jpg" alt="Интерфейс SoundDeck Obsidian Audio Deck" width="900" />
+<img src="docs/preview.png" alt="Интерфейс SoundDeck Obsidian Audio Deck" width="900" />
 
 </div>
 
