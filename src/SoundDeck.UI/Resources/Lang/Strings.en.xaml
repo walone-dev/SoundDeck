@@ -1,0 +1,212 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Window & Top Header -->
+    <sys:String x:Key="Str_WindowTitle">SoundDeck — Studio Soundboard</sys:String>
+    <sys:String x:Key="Str_Tab_Pad">Soundboard</sys:String>
+    <sys:String x:Key="Str_Tab_Audio">Audio &amp; APO</sys:String>
+    <sys:String x:Key="Str_Tab_Hotkeys">Hotkeys</sys:String>
+    <sys:String x:Key="Str_SearchPlaceholder">Search... (Ctrl+F)</sys:String>
+    <sys:String x:Key="Str_SearchTooltip">Search sounds by title (Ctrl+F)</sys:String>
+    <sys:String x:Key="Str_ClearSearchTooltip">Clear search (Esc)</sys:String>
+    <sys:String x:Key="Str_ViewModeTooltip">Switch library layout: Tiles / Compact List</sys:String>
+    <sys:String x:Key="Str_View_Tiles">Tiles</sys:String>
+    <sys:String x:Key="Str_View_List">List</sys:String>
+    <sys:String x:Key="Str_Btn_Add">Add</sys:String>
+    <sys:String x:Key="Str_Lang_Tooltip">Interface language (RU / EN / UA)</sys:String>
+    <sys:String x:Key="Str_Win_Minimize">Minimize</sys:String>
+    <sys:String x:Key="Str_Win_Maximize">Maximize / Restore</sys:String>
+    <sys:String x:Key="Str_Win_Close">Close</sys:String>
+
+    <!-- Sidebar -->
+    <sys:String x:Key="Str_Sidebar_Categories">CATEGORIES</sys:String>
+    <sys:String x:Key="Str_Sidebar_RmbHint">RMB — menu</sys:String>
+    <sys:String x:Key="Str_Cat_All">All Sounds</sys:String>
+    <sys:String x:Key="Str_Cat_Favorites">★ Favorites</sys:String>
+    <sys:String x:Key="Str_Cat_Default">General</sys:String>
+    <sys:String x:Key="Str_Cat_Rename">Rename category</sys:String>
+    <sys:String x:Key="Str_Cat_Delete">Delete category</sys:String>
+    <sys:String x:Key="Str_Cat_NewPlaceholder">New category...</sys:String>
+    <sys:String x:Key="Str_Cat_AddTooltip">Create category</sys:String>
+    <sys:String x:Key="Str_Sidebar_LevelDb">Level (dB)</sys:String>
+    <sys:String x:Key="Str_Sidebar_LevelDbTooltip">Automatically matches every sound to the target dB loudness while preserving full dynamics (87 dB ≈ 67%, 110 dB = 100%)</sys:String>
+    <sys:String x:Key="Str_Sidebar_PanelSettings">BOARD SETTINGS</sys:String>
+    <sys:String x:Key="Str_Sidebar_RepeatPress">On repeat trigger</sys:String>
+    <sys:String x:Key="Str_PlayMode_Restart">Restart from beginning</sys:String>
+    <sys:String x:Key="Str_PlayMode_Toggle">Stop sound (Toggle)</sys:String>
+    <sys:String x:Key="Str_PlayMode_Overlap">Overlap (Polyphony)</sys:String>
+    <sys:String x:Key="Str_Opt_SingleSound">Only 1 sound at a time</sys:String>
+    <sys:String x:Key="Str_Opt_MinToTray">Minimize to tray on close</sys:String>
+    <sys:String x:Key="Str_Opt_Autostart">Start with Windows</sys:String>
+    <sys:String x:Key="Str_Opt_StartInTray">Start minimized to tray</sys:String>
+    <sys:String x:Key="Str_Opt_Language">Language</sys:String>
+    <sys:String x:Key="Str_Btn_CleanMissing">Clean up missing files</sys:String>
+
+    <!-- Cards & List -->
+    <sys:String x:Key="Str_Ctx_PreviewLocal">Preview locally (headphones only)</sys:String>
+    <sys:String x:Key="Str_Ctx_SoundSettings">Sound Settings (DSP)...</sys:String>
+    <sys:String x:Key="Str_Ctx_ToggleFavorite">Toggle Favorite</sys:String>
+    <sys:String x:Key="Str_Ctx_ColorTag">Color tag</sys:String>
+    <sys:String x:Key="Str_Color_None">No color</sys:String>
+    <sys:String x:Key="Str_Color_Blue">Blue</sys:String>
+    <sys:String x:Key="Str_Color_Cyan">Cyan</sys:String>
+    <sys:String x:Key="Str_Color_Emerald">Emerald</sys:String>
+    <sys:String x:Key="Str_Color_Amber">Amber</sys:String>
+    <sys:String x:Key="Str_Color_Red">Red</sys:String>
+    <sys:String x:Key="Str_Color_Purple">Purple</sys:String>
+    <sys:String x:Key="Str_Ctx_Rename">Rename</sys:String>
+    <sys:String x:Key="Str_Ctx_AssignHotkey">Assign hotkey</sys:String>
+    <sys:String x:Key="Str_Ctx_MoveToCategory">Move to category</sys:String>
+    <sys:String x:Key="Str_Ctx_RelinkFile">Relink audio file...</sys:String>
+    <sys:String x:Key="Str_Ctx_OpenInExplorer">Show in Explorer</sys:String>
+    <sys:String x:Key="Str_Ctx_DeleteSound">Delete sound</sys:String>
+    <sys:String x:Key="Str_Card_HotkeyNone">None</sys:String>
+    <sys:String x:Key="Str_Card_FileMissing">File missing!</sys:String>
+    <sys:String x:Key="Str_Card_Playing">Playing...</sys:String>
+    <sys:String x:Key="Str_Card_ClickToPlay">Click to play</sys:String>
+    <sys:String x:Key="Str_Card_StopTooltip">Stop</sys:String>
+    <sys:String x:Key="Str_Card_LoopTooltip">Loop</sys:String>
+    <sys:String x:Key="Str_Card_PreviewTooltip">Preview locally (not sent to microphone / Discord)</sys:String>
+    <sys:String x:Key="Str_Card_SettingsTooltip">Track Settings (Trim / Fade / Speed / Hold)</sys:String>
+    <sys:String x:Key="Str_Card_DeleteTooltip">Delete sound (Del)</sys:String>
+    <sys:String x:Key="Str_Card_FavoriteTooltip">Favorite</sys:String>
+    <sys:String x:Key="Str_List_ColFormat">FORMAT</sys:String>
+    <sys:String x:Key="Str_List_ColTitle">TITLE</sys:String>
+    <sys:String x:Key="Str_List_ColHotkey">HOTKEY</sys:String>
+    <sys:String x:Key="Str_List_ColTime">TIME</sys:String>
+    <sys:String x:Key="Str_List_ColActions">ACTIONS</sys:String>
+
+    <!-- Empty States & Drop Overlay -->
+    <sys:String x:Key="Str_Empty_Title">Drag &amp; drop audio files or folders here</sys:String>
+    <sys:String x:Key="Str_Empty_Desc">Supports MP3, WAV, OGG, FLAC, M4A, AAC, WMA and OPUS. Right-click a track for categories &amp; DSP.</sys:String>
+    <sys:String x:Key="Str_Empty_BrowseBtn">Browse files in Explorer</sys:String>
+    <sys:String x:Key="Str_SearchEmpty_Title">No sounds match your search</sys:String>
+    <sys:String x:Key="Str_SearchEmpty_Desc">Try another query or switch to the «All Sounds» category.</sys:String>
+    <sys:String x:Key="Str_SearchEmpty_ResetBtn">Clear search</sys:String>
+    <sys:String x:Key="Str_Drop_Title">Drop audio files here</sys:String>
+    <sys:String x:Key="Str_Drop_SubtitleFmt">Drop audio files or folders to add to «{0}»</sys:String>
+
+    <!-- Audio & APO Tab -->
+    <sys:String x:Key="Str_Audio_ModeTitle">Microphone Audio Routing Mode</sys:String>
+    <sys:String x:Key="Str_Audio_RefreshDevices">Refresh devices</sys:String>
+    <sys:String x:Key="Str_Audio_ModeApoTitle">Direct Microphone Injection (APO)</sys:String>
+    <sys:String x:Key="Str_Audio_ModeApoDesc">Soundpad-style — no VB-CABLE needed, chains cleanly with Equalizer APO</sys:String>
+    <sys:String x:Key="Str_Audio_ModeVbTitle">Virtual Audio Cable (VB-CABLE)</sys:String>
+    <sys:String x:Key="Str_Audio_ModeVbDesc">Classic routing via VB-Audio Virtual Cable / Voicemeeter</sys:String>
+    <sys:String x:Key="Str_Audio_InstallApo">Install on microphone</sys:String>
+    <sys:String x:Key="Str_Audio_UninstallApo">Uninstall</sys:String>
+    <sys:String x:Key="Str_Audio_ApoStatePrefix">audiodg.exe status: </sys:String>
+    <sys:String x:Key="Str_Audio_PhysicalMicTitle">1. Physical Microphone (Direct APO)</sys:String>
+    <sys:String x:Key="Str_Audio_SoundsToMic">Sounds to mic</sys:String>
+    <sys:String x:Key="Str_Audio_MuteVoice">Mute voice</sys:String>
+    <sys:String x:Key="Str_Audio_ApoHookMode">APO Hook Mode:</sys:String>
+    <sys:String x:Key="Str_ApoHook_Efx">EFX — Endpoint Effect (Discord RAW, games, OBS — recommended)</sys:String>
+    <sys:String x:Key="Str_ApoHook_CompEfx">Composite EFX — effect chain (headsets with OEM software)</sys:String>
+    <sys:String x:Key="Str_ApoHook_Sfx">SFX — Stream Effect (standard mode, non-RAW)</sys:String>
+    <sys:String x:Key="Str_ApoHook_Lfx">LFX — Classic PreMix (legacy Soundpad mode)</sys:String>
+    <sys:String x:Key="Str_Audio_ApoHookHint">Mode changed — click «Install on microphone» to apply.</sys:String>
+    <sys:String x:Key="Str_Audio_MicSoundsVol">Soundboard level in mic:</sys:String>
+    <sys:String x:Key="Str_Audio_VoiceVol">Your voice volume:</sys:String>
+    <sys:String x:Key="Str_Audio_TestToneBtn">Test tone (440 Hz)</sys:String>
+    <sys:String x:Key="Str_Audio_ApoVoiceLevel">Voice level in APO:</sys:String>
+    <sys:String x:Key="Str_Audio_OpenVbSite">Open VB-CABLE site</sys:String>
+    <sys:String x:Key="Str_Audio_VbHint">Select «CABLE Input» below and set «CABLE Output (VB-Audio Virtual Cable)» as your microphone in Discord.</sys:String>
+    <sys:String x:Key="Str_Audio_VbDevTitle">1. Virtual Output Device (for Discord)</sys:String>
+    <sys:String x:Key="Str_Audio_SendToDiscord">Output to Discord</sys:String>
+    <sys:String x:Key="Str_Audio_DiscordVol">Volume in Discord:</sys:String>
+    <sys:String x:Key="Str_Audio_TestDiscordBtn">Test Discord bus (440 Hz)</sys:String>
+    <sys:String x:Key="Str_Audio_VbMicTitle">2. Microphone Mix (into VB-CABLE)</sys:String>
+    <sys:String x:Key="Str_Audio_ToDiscord">To Discord</sys:String>
+    <sys:String x:Key="Str_Audio_VoiceLabel">Voice volume:</sys:String>
+    <sys:String x:Key="Str_Audio_NoiseGate">Noise Gate:</sys:String>
+    <sys:String x:Key="Str_Audio_MicLevel">Microphone level:</sys:String>
+    <sys:String x:Key="Str_Audio_MonitorTitle">Local Monitoring (Headphones / Speakers)</sys:String>
+    <sys:String x:Key="Str_Audio_HearSounds">Hear sounds</sys:String>
+    <sys:String x:Key="Str_Audio_HeadphonesVol">Headphones volume:</sys:String>
+    <sys:String x:Key="Str_Audio_Sidetone">Monitor own voice in headphones (sidetone)</sys:String>
+    <sys:String x:Key="Str_Audio_OwnVoiceVol">Own voice volume:</sys:String>
+    <sys:String x:Key="Str_Audio_TestMonitorBtn">Test headphones (440 Hz)</sys:String>
+    <sys:String x:Key="Str_Audio_LoudnessTitle">Unified Track Loudness Target (dB)</sys:String>
+    <sys:String x:Key="Str_Audio_AutoLoudness">Auto loudness match</sys:String>
+    <sys:String x:Key="Str_Audio_TargetDbLabel">Target level (dB):</sys:String>
+    <sys:String x:Key="Str_Audio_LoudnessDesc">Every track is automatically matched to the target dB loudness while preserving full dynamic range. 87 dB ≈ 67%, 110 dB = 100%. Updates live.</sys:String>
+    <sys:String x:Key="Str_Audio_StudioTitle">Studio Microphone &amp; Auto-Ducking</sys:String>
+    <sys:String x:Key="Str_Audio_MicChannels">Mic channels (XLR):</sys:String>
+    <sys:String x:Key="Str_MicCh_Stereo">Stereo (unchanged — default)</sys:String>
+    <sys:String x:Key="Str_MicCh_Mono">Mono (L+R sum to both channels)</sys:String>
+    <sys:String x:Key="Str_MicCh_Left">Left channel only → both ears (Focusrite / Steinberg)</sys:String>
+    <sys:String x:Key="Str_MicCh_Right">Right channel only → both ears</sys:String>
+    <sys:String x:Key="Str_Audio_DuckMic">Duck my voice while a soundboard track is playing</sys:String>
+    <sys:String x:Key="Str_Audio_DuckMicLevel">Remaining voice volume:</sys:String>
+    <sys:String x:Key="Str_Audio_DuckSounds">Automatically duck soundboard tracks (to 30%) when I speak</sys:String>
+    <sys:String x:Key="Str_Audio_WasapiBuffer">WASAPI Buffer (latency):</sys:String>
+
+    <!-- Hotkeys Tab -->
+    <sys:String x:Key="Str_Hk_LowLevelTitle">Gaming Global Hotkeys Mode (Low-Level Hook)</sys:String>
+    <sys:String x:Key="Str_Hk_On">On</sys:String>
+    <sys:String x:Key="Str_Hk_LowLevelDesc">SoundDeck never swallows keys in games or Discord. Supports Hold-to-Play and side mouse buttons (MMB / M4 / M5).</sys:String>
+    <sys:String x:Key="Str_Hk_StopAllTitle">Stop All sounds</sys:String>
+    <sys:String x:Key="Str_Hk_MuteMicTitle">Mute microphone</sys:String>
+    <sys:String x:Key="Str_Hk_ToggleMicTitle">Toggle mic output</sys:String>
+    <sys:String x:Key="Str_Hk_SoundsListTitle">Sound Hotkeys (global in background)</sys:String>
+    <sys:String x:Key="Str_Hk_Empty">No sounds yet. Add audio files in the «Soundboard» tab.</sys:String>
+    <sys:String x:Key="Str_Hk_AssignBtn">Assign</sys:String>
+    <sys:String x:Key="Str_Hk_DeleteBtn">Clear</sys:String>
+    <sys:String x:Key="Str_Hk_StatusHold">Hold-to-Play</sys:String>
+    <sys:String x:Key="Str_Hk_StatusActive">Active globally</sys:String>
+    <sys:String x:Key="Str_Hk_StatusNone">Unassigned</sys:String>
+
+    <!-- Bottom Transport Deck -->
+    <sys:String x:Key="Str_Deck_Pause">Pause</sys:String>
+    <sys:String x:Key="Str_Deck_Resume">Resume</sys:String>
+    <sys:String x:Key="Str_Deck_StreamsFmt">Active: {0}</sys:String>
+    <sys:String x:Key="Str_Deck_ScrubTooltip">Click or drag to seek</sys:String>
+    <sys:String x:Key="Str_Deck_HeadphonesTooltip">Local headphones monitoring volume</sys:String>
+    <sys:String x:Key="Str_Deck_ToMic">To Mic</sys:String>
+    <sys:String x:Key="Str_Deck_ToMicTooltip">Send sounds to microphone / Discord</sys:String>
+    <sys:String x:Key="Str_Deck_ToHeadphones">Phones</sys:String>
+    <sys:String x:Key="Str_Deck_ToHeadphonesTooltip">Hear sounds in headphones</sys:String>
+    <sys:String x:Key="Str_Deck_Mute">Mute</sys:String>
+    <sys:String x:Key="Str_Deck_MuteTooltip">Mute your microphone voice</sys:String>
+    <sys:String x:Key="Str_Deck_UndoFmt">Undo delete «{0}»</sys:String>
+    <sys:String x:Key="Str_ApoPill_Active">APO: Active</sys:String>
+    <sys:String x:Key="Str_ApoPill_Waiting">APO: Waiting</sys:String>
+    <sys:String x:Key="Str_ApoPill_NotInstalled">APO: Not installed</sys:String>
+    <sys:String x:Key="Str_ApoPill_VbCable">Mode: VB-CABLE</sys:String>
+
+    <!-- Dialogs -->
+    <sys:String x:Key="Str_Dlg_Cancel">Cancel</sys:String>
+    <sys:String x:Key="Str_Dlg_Save">Save</sys:String>
+    <sys:String x:Key="Str_Dlg_ResetAll">Reset all</sys:String>
+    <sys:String x:Key="Str_Dlg_DspTitle">Sound Settings (DSP)</sys:String>
+    <sys:String x:Key="Str_Dlg_TrimHeader">Non-destructive trim (seconds, 0 at end = full track)</sys:String>
+    <sys:String x:Key="Str_Dlg_TrimStart">Start (s):</sys:String>
+    <sys:String x:Key="Str_Dlg_TrimEnd">End (s):</sys:String>
+    <sys:String x:Key="Str_Dlg_FadeHeader">Smooth Fade-In &amp; Fade-Out (milliseconds)</sys:String>
+    <sys:String x:Key="Str_Dlg_FadeIn">Fade-In (ms):</sys:String>
+    <sys:String x:Key="Str_Dlg_FadeOut">Fade-Out (ms):</sys:String>
+    <sys:String x:Key="Str_Dlg_Speed">Speed / Pitch:</sys:String>
+    <sys:String x:Key="Str_Dlg_Norm">Normalization:</sys:String>
+    <sys:String x:Key="Str_Dlg_NormAutoActive">Auto dB loudness match is active (manual not needed)</sys:String>
+    <sys:String x:Key="Str_Dlg_NormOriginal">1.00x (original)</sys:String>
+    <sys:String x:Key="Str_Dlg_Auto">Auto</sys:String>
+    <sys:String x:Key="Str_Dlg_Reset">Reset</sys:String>
+    <sys:String x:Key="Str_Dlg_HoldToPlay">Hold-to-Play (plays while hotkey is held down)</sys:String>
+    <sys:String x:Key="Str_Dlg_HkTitle">Assign Hotkey</sys:String>
+    <sys:String x:Key="Str_Dlg_HkPrompt">Press a key, combination, or mouse button (MMB / M4 / M5)...</sys:String>
+    <sys:String x:Key="Str_Dlg_HkClear">Clear hotkey</sys:String>
+    <sys:String x:Key="Str_Dlg_InputTitle">Enter value</sys:String>
+
+    <!-- Tray Menu -->
+    <sys:String x:Key="Str_Tray_Open">Open SoundDeck</sys:String>
+    <sys:String x:Key="Str_Tray_Pause">Pause</sys:String>
+    <sys:String x:Key="Str_Tray_Resume">Resume playback</sys:String>
+    <sys:String x:Key="Str_Tray_StopAll">Stop all sounds (Stop All)</sys:String>
+    <sys:String x:Key="Str_Tray_MicOut">Send sounds to microphone</sys:String>
+    <sys:String x:Key="Str_Tray_Mute">Mute microphone</sys:String>
+    <sys:String x:Key="Str_Tray_Exit">Exit</sys:String>
+    <sys:String x:Key="Str_Unit_Db">dB</sys:String>
+    <sys:String x:Key="Str_Unit_Ms">ms</sys:String>
+    <sys:String x:Key="Str_Unit_Off">Off</sys:String>
+</ResourceDictionary>

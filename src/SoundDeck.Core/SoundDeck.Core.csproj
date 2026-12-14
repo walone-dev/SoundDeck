@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A1000001-1111-4444-8888-000000000001}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SoundDeck.Core</RootNamespace>
+    <AssemblyName>SoundDeck.Core</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Models\AudioDeviceInfo.cs" />
+    <Compile Include="Models\AudioRoutingSettings.cs" />
+    <Compile Include="Models\AppSettings.cs" />
+    <Compile Include="Models\HotkeyBinding.cs" />
+    <Compile Include="Models\PlaybackStateSnapshot.cs" />
+    <Compile Include="Models\SoundCategory.cs" />
+    <Compile Include="Models\SoundEntry.cs" />
+    <Compile Include="Interfaces\IAudioDeviceService.cs" />
+    <Compile Include="Interfaces\IAudioEngine.cs" />
+    <Compile Include="Interfaces\IHotkeyManager.cs" />
+    <Compile Include="Interfaces\ISettingsManager.cs" />
+    <Compile Include="Interfaces\ISoundLibraryService.cs" />
+    <Compile Include="Services\AudioMetadataReader.cs" />
+    <Compile Include="Services\JsonHelper.cs" />
+    <Compile Include="Services\SettingsManager.cs" />
+    <Compile Include="Services\SoundLibraryService.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

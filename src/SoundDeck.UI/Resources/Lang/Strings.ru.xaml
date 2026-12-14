@@ -1,0 +1,212 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Window & Top Header -->
+    <sys:String x:Key="Str_WindowTitle">SoundDeck — Студийный саундборд</sys:String>
+    <sys:String x:Key="Str_Tab_Pad">Панель</sys:String>
+    <sys:String x:Key="Str_Tab_Audio">Аудио и APO</sys:String>
+    <sys:String x:Key="Str_Tab_Hotkeys">Хоткеи</sys:String>
+    <sys:String x:Key="Str_SearchPlaceholder">Поиск... (Ctrl+F)</sys:String>
+    <sys:String x:Key="Str_SearchTooltip">Поиск по названию (Ctrl+F)</sys:String>
+    <sys:String x:Key="Str_ClearSearchTooltip">Очистить поиск (Esc)</sys:String>
+    <sys:String x:Key="Str_ViewModeTooltip">Переключить вид: Плитка / Компактный список</sys:String>
+    <sys:String x:Key="Str_View_Tiles">Плитка</sys:String>
+    <sys:String x:Key="Str_View_List">Список</sys:String>
+    <sys:String x:Key="Str_Btn_Add">Добавить</sys:String>
+    <sys:String x:Key="Str_Lang_Tooltip">Язык интерфейса (RU / EN / UA)</sys:String>
+    <sys:String x:Key="Str_Win_Minimize">Свернуть</sys:String>
+    <sys:String x:Key="Str_Win_Maximize">Развернуть / Восстановить</sys:String>
+    <sys:String x:Key="Str_Win_Close">Закрыть</sys:String>
+
+    <!-- Sidebar -->
+    <sys:String x:Key="Str_Sidebar_Categories">КАТЕГОРИИ</sys:String>
+    <sys:String x:Key="Str_Sidebar_RmbHint">ПКМ — меню</sys:String>
+    <sys:String x:Key="Str_Cat_All">Все звуки</sys:String>
+    <sys:String x:Key="Str_Cat_Favorites">★ Избранное</sys:String>
+    <sys:String x:Key="Str_Cat_Default">Основные</sys:String>
+    <sys:String x:Key="Str_Cat_Rename">Переименовать категорию</sys:String>
+    <sys:String x:Key="Str_Cat_Delete">Удалить категорию</sys:String>
+    <sys:String x:Key="Str_Cat_NewPlaceholder">Новая категория...</sys:String>
+    <sys:String x:Key="Str_Cat_AddTooltip">Создать категорию</sys:String>
+    <sys:String x:Key="Str_Sidebar_LevelDb">Уровень (дБ)</sys:String>
+    <sys:String x:Key="Str_Sidebar_LevelDbTooltip">Подгоняет все треки к единому уровню в дБ с сохранением динамики (87 дБ ≈ 67%, 110 дБ = 100%)</sys:String>
+    <sys:String x:Key="Str_Sidebar_PanelSettings">ПАРАМЕТРЫ ПАНЕЛИ</sys:String>
+    <sys:String x:Key="Str_Sidebar_RepeatPress">Повторное нажатие</sys:String>
+    <sys:String x:Key="Str_PlayMode_Restart">Перезапуск сначала</sys:String>
+    <sys:String x:Key="Str_PlayMode_Toggle">Остановить звук (Toggle)</sys:String>
+    <sys:String x:Key="Str_PlayMode_Overlap">Наложение (Полифония)</sys:String>
+    <sys:String x:Key="Str_Opt_SingleSound">Только 1 звук сразу</sys:String>
+    <sys:String x:Key="Str_Opt_MinToTray">Сворачивать в трей</sys:String>
+    <sys:String x:Key="Str_Opt_Autostart">Автозапуск с Windows</sys:String>
+    <sys:String x:Key="Str_Opt_StartInTray">Запускать в трей</sys:String>
+    <sys:String x:Key="Str_Opt_Language">Язык интерфейса</sys:String>
+    <sys:String x:Key="Str_Btn_CleanMissing">Очистить пропавшие файлы</sys:String>
+
+    <!-- Cards & List -->
+    <sys:String x:Key="Str_Ctx_PreviewLocal">Прослушать только себе</sys:String>
+    <sys:String x:Key="Str_Ctx_SoundSettings">Параметры звука (DSP)...</sys:String>
+    <sys:String x:Key="Str_Ctx_ToggleFavorite">В избранное</sys:String>
+    <sys:String x:Key="Str_Ctx_ColorTag">Цветная метка</sys:String>
+    <sys:String x:Key="Str_Color_None">Без цвета</sys:String>
+    <sys:String x:Key="Str_Color_Blue">Синий</sys:String>
+    <sys:String x:Key="Str_Color_Cyan">Циан</sys:String>
+    <sys:String x:Key="Str_Color_Emerald">Изумрудный</sys:String>
+    <sys:String x:Key="Str_Color_Amber">Янтарный</sys:String>
+    <sys:String x:Key="Str_Color_Red">Красный</sys:String>
+    <sys:String x:Key="Str_Color_Purple">Фиолетовый</sys:String>
+    <sys:String x:Key="Str_Ctx_Rename">Переименовать</sys:String>
+    <sys:String x:Key="Str_Ctx_AssignHotkey">Назначить горячую клавишу</sys:String>
+    <sys:String x:Key="Str_Ctx_MoveToCategory">Переместить в категорию</sys:String>
+    <sys:String x:Key="Str_Ctx_RelinkFile">Указать новый путь к файлу...</sys:String>
+    <sys:String x:Key="Str_Ctx_OpenInExplorer">Показать файл в Проводнике</sys:String>
+    <sys:String x:Key="Str_Ctx_DeleteSound">Удалить звук</sys:String>
+    <sys:String x:Key="Str_Card_HotkeyNone">Нет</sys:String>
+    <sys:String x:Key="Str_Card_FileMissing">Файл не найден!</sys:String>
+    <sys:String x:Key="Str_Card_Playing">Воспроизводится...</sys:String>
+    <sys:String x:Key="Str_Card_ClickToPlay">Нажмите для запуска</sys:String>
+    <sys:String x:Key="Str_Card_StopTooltip">Остановить</sys:String>
+    <sys:String x:Key="Str_Card_LoopTooltip">Повтор (Loop)</sys:String>
+    <sys:String x:Key="Str_Card_PreviewTooltip">Прослушать только себе (не идёт в микрофон / Discord)</sys:String>
+    <sys:String x:Key="Str_Card_SettingsTooltip">Параметры трека (Обрезка / Fade / Скорость / Hold)</sys:String>
+    <sys:String x:Key="Str_Card_DeleteTooltip">Удалить звук (Del)</sys:String>
+    <sys:String x:Key="Str_Card_FavoriteTooltip">Избранное</sys:String>
+    <sys:String x:Key="Str_List_ColFormat">ФОРМАТ</sys:String>
+    <sys:String x:Key="Str_List_ColTitle">НАЗВАНИЕ</sys:String>
+    <sys:String x:Key="Str_List_ColHotkey">КЛАВИША</sys:String>
+    <sys:String x:Key="Str_List_ColTime">ВРЕМЯ</sys:String>
+    <sys:String x:Key="Str_List_ColActions">ДЕЙСТВИЯ</sys:String>
+
+    <!-- Empty States & Drop Overlay -->
+    <sys:String x:Key="Str_Empty_Title">Перетащите аудиофайлы или папки сюда</sys:String>
+    <sys:String x:Key="Str_Empty_Desc">MP3, WAV, OGG, FLAC, M4A, AAC, WMA и OPUS. ПКМ по треку — категории и параметры.</sys:String>
+    <sys:String x:Key="Str_Empty_BrowseBtn">Выбрать файлы через Проводник</sys:String>
+    <sys:String x:Key="Str_SearchEmpty_Title">По вашему запросу ничего не найдено</sys:String>
+    <sys:String x:Key="Str_SearchEmpty_Desc">Попробуйте изменить запрос или выберите категорию «Все звуки».</sys:String>
+    <sys:String x:Key="Str_SearchEmpty_ResetBtn">Сбросить поиск</sys:String>
+    <sys:String x:Key="Str_Drop_Title">Отпустите аудиофайлы здесь</sys:String>
+    <sys:String x:Key="Str_Drop_SubtitleFmt">Отпустите аудиофайлы или папки для добавления в «{0}»</sys:String>
+
+    <!-- Audio & APO Tab -->
+    <sys:String x:Key="Str_Audio_ModeTitle">Режим передачи звука в микрофон</sys:String>
+    <sys:String x:Key="Str_Audio_RefreshDevices">Обновить устройства</sys:String>
+    <sys:String x:Key="Str_Audio_ModeApoTitle">Прямой вывод в микрофон (APO)</sys:String>
+    <sys:String x:Key="Str_Audio_ModeApoDesc">Как в Soundpad — без VB-CABLE, совместим с Equalizer APO</sys:String>
+    <sys:String x:Key="Str_Audio_ModeVbTitle">Виртуальный кабель (VB-CABLE)</sys:String>
+    <sys:String x:Key="Str_Audio_ModeVbDesc">Классическая маршрутизация через VB-Audio / Voicemeeter</sys:String>
+    <sys:String x:Key="Str_Audio_InstallApo">Установить на микрофон</sys:String>
+    <sys:String x:Key="Str_Audio_UninstallApo">Удалить</sys:String>
+    <sys:String x:Key="Str_Audio_ApoStatePrefix">Состояние audiodg.exe: </sys:String>
+    <sys:String x:Key="Str_Audio_PhysicalMicTitle">1. Физический микрофон (инъекция APO)</sys:String>
+    <sys:String x:Key="Str_Audio_SoundsToMic">Звуки в микрофон</sys:String>
+    <sys:String x:Key="Str_Audio_MuteVoice">Mute голоса</sys:String>
+    <sys:String x:Key="Str_Audio_ApoHookMode">Режим встраивания APO:</sys:String>
+    <sys:String x:Key="Str_ApoHook_Efx">EFX — Endpoint Effect (Discord RAW, игры, OBS — рекомендуется)</sys:String>
+    <sys:String x:Key="Str_ApoHook_CompEfx">Composite EFX — цепочка эффектов (гарнитуры с родным ПО)</sys:String>
+    <sys:String x:Key="Str_ApoHook_Sfx">SFX — Stream Effect (обычный режим, без RAW)</sys:String>
+    <sys:String x:Key="Str_ApoHook_Lfx">LFX — классический PreMix (как в старом Soundpad)</sys:String>
+    <sys:String x:Key="Str_Audio_ApoHookHint">Режим изменён — нажмите «Установить на микрофон», чтобы применить.</sys:String>
+    <sys:String x:Key="Str_Audio_MicSoundsVol">Громкость звуков в микр.:</sys:String>
+    <sys:String x:Key="Str_Audio_VoiceVol">Громкость вашего голоса:</sys:String>
+    <sys:String x:Key="Str_Audio_TestToneBtn">Тест сигнала (440 Гц)</sys:String>
+    <sys:String x:Key="Str_Audio_ApoVoiceLevel">Уровень голоса в APO:</sys:String>
+    <sys:String x:Key="Str_Audio_OpenVbSite">Открыть сайт VB-CABLE</sys:String>
+    <sys:String x:Key="Str_Audio_VbHint">Выберите ниже «CABLE Input», а в Discord укажите микрофон «CABLE Output (VB-Audio Virtual Cable)».</sys:String>
+    <sys:String x:Key="Str_Audio_VbDevTitle">1. Виртуальное устройство (для Discord)</sys:String>
+    <sys:String x:Key="Str_Audio_SendToDiscord">Передавать в Discord</sys:String>
+    <sys:String x:Key="Str_Audio_DiscordVol">Громкость в Discord:</sys:String>
+    <sys:String x:Key="Str_Audio_TestDiscordBtn">Тест в Discord-шину (440 Гц)</sys:String>
+    <sys:String x:Key="Str_Audio_VbMicTitle">2. Обычный микрофон (подмешивание)</sys:String>
+    <sys:String x:Key="Str_Audio_ToDiscord">В Discord</sys:String>
+    <sys:String x:Key="Str_Audio_VoiceLabel">Громкость голоса:</sys:String>
+    <sys:String x:Key="Str_Audio_NoiseGate">Шумоподавление (Gate):</sys:String>
+    <sys:String x:Key="Str_Audio_MicLevel">Уровень микрофона:</sys:String>
+    <sys:String x:Key="Str_Audio_MonitorTitle">Локальное прослушивание (Наушники)</sys:String>
+    <sys:String x:Key="Str_Audio_HearSounds">Слышать звуки</sys:String>
+    <sys:String x:Key="Str_Audio_HeadphonesVol">Громкость в наушниках:</sys:String>
+    <sys:String x:Key="Str_Audio_Sidetone">Слышать собственный голос в наушниках (sidetone)</sys:String>
+    <sys:String x:Key="Str_Audio_OwnVoiceVol">Громкость своего голоса:</sys:String>
+    <sys:String x:Key="Str_Audio_TestMonitorBtn">Проверить наушники (440 Гц)</sys:String>
+    <sys:String x:Key="Str_Audio_LoudnessTitle">Единый уровень громкости треков (дБ)</sys:String>
+    <sys:String x:Key="Str_Audio_AutoLoudness">Автоподгон громкости</sys:String>
+    <sys:String x:Key="Str_Audio_TargetDbLabel">Целевой уровень (дБ):</sys:String>
+    <sys:String x:Key="Str_Audio_LoudnessDesc">Каждый трек автоматически выравнивается по активной громкости с полным сохранением динамики. 87 дБ ≈ 67%, 110 дБ = 100%. Применяется на лету.</sys:String>
+    <sys:String x:Key="Str_Audio_StudioTitle">Студийный микрофон и Auto-Ducking</sys:String>
+    <sys:String x:Key="Str_Audio_MicChannels">Каналы микрофона (XLR):</sys:String>
+    <sys:String x:Key="Str_MicCh_Stereo">Стерео (без изменений — по умолчанию)</sys:String>
+    <sys:String x:Key="Str_MicCh_Mono">Моно (сумма L+R в оба канала)</sys:String>
+    <sys:String x:Key="Str_MicCh_Left">Только левый канал → в оба уха (Focusrite / Steinberg)</sys:String>
+    <sys:String x:Key="Str_MicCh_Right">Только правый канал → в оба уха</sys:String>
+    <sys:String x:Key="Str_Audio_DuckMic">Приглушать мой голос, пока играет звук с панели</sys:String>
+    <sys:String x:Key="Str_Audio_DuckMicLevel">Остаточная громкость голоса:</sys:String>
+    <sys:String x:Key="Str_Audio_DuckSounds">Автоматически приглушать звуки панели (до 30%), когда я говорю</sys:String>
+    <sys:String x:Key="Str_Audio_WasapiBuffer">Буфер WASAPI (задержка):</sys:String>
+
+    <!-- Hotkeys Tab -->
+    <sys:String x:Key="Str_Hk_LowLevelTitle">Игровой режим глобальных клавиш (Low-Level Hook)</sys:String>
+    <sys:String x:Key="Str_Hk_On">Вкл</sys:String>
+    <sys:String x:Key="Str_Hk_LowLevelDesc">SoundDeck не перехватывает клавиши у игр и Discord. Поддерживаются Hold-to-Play и боковые кнопки мыши (СКМ / M4 / M5).</sys:String>
+    <sys:String x:Key="Str_Hk_StopAllTitle">Stop All (стоп всех)</sys:String>
+    <sys:String x:Key="Str_Hk_MuteMicTitle">Mute микрофона</sys:String>
+    <sys:String x:Key="Str_Hk_ToggleMicTitle">Вкл/Выкл в микрофон</sys:String>
+    <sys:String x:Key="Str_Hk_SoundsListTitle">Горячие клавиши для звуков</sys:String>
+    <sys:String x:Key="Str_Hk_Empty">Список звуков пуст. Добавьте файлы во вкладке «Панель».</sys:String>
+    <sys:String x:Key="Str_Hk_AssignBtn">Назначить</sys:String>
+    <sys:String x:Key="Str_Hk_DeleteBtn">Удалить</sys:String>
+    <sys:String x:Key="Str_Hk_StatusHold">Удержание (Hold)</sys:String>
+    <sys:String x:Key="Str_Hk_StatusActive">Активна глобально</sys:String>
+    <sys:String x:Key="Str_Hk_StatusNone">Не назначена</sys:String>
+
+    <!-- Bottom Transport Deck -->
+    <sys:String x:Key="Str_Deck_Pause">Пауза</sys:String>
+    <sys:String x:Key="Str_Deck_Resume">Продолжить</sys:String>
+    <sys:String x:Key="Str_Deck_StreamsFmt">Потоков: {0}</sys:String>
+    <sys:String x:Key="Str_Deck_ScrubTooltip">Нажмите или потяните для перемотки</sys:String>
+    <sys:String x:Key="Str_Deck_HeadphonesTooltip">Громкость прослушивания в наушниках</sys:String>
+    <sys:String x:Key="Str_Deck_ToMic">В микр.</sys:String>
+    <sys:String x:Key="Str_Deck_ToMicTooltip">Передавать звуки в микрофон / Discord</sys:String>
+    <sys:String x:Key="Str_Deck_ToHeadphones">В наушн.</sys:String>
+    <sys:String x:Key="Str_Deck_ToHeadphonesTooltip">Слышать звуки в наушниках</sys:String>
+    <sys:String x:Key="Str_Deck_Mute">Mute</sys:String>
+    <sys:String x:Key="Str_Deck_MuteTooltip">Выключить голос с микрофона</sys:String>
+    <sys:String x:Key="Str_Deck_UndoFmt">Отменить удаление «{0}»</sys:String>
+    <sys:String x:Key="Str_ApoPill_Active">APO: Активен</sys:String>
+    <sys:String x:Key="Str_ApoPill_Waiting">APO: Ожидание</sys:String>
+    <sys:String x:Key="Str_ApoPill_NotInstalled">APO: Не установлен</sys:String>
+    <sys:String x:Key="Str_ApoPill_VbCable">Режим: VB-CABLE</sys:String>
+
+    <!-- Dialogs -->
+    <sys:String x:Key="Str_Dlg_Cancel">Отмена</sys:String>
+    <sys:String x:Key="Str_Dlg_Save">Сохранить</sys:String>
+    <sys:String x:Key="Str_Dlg_ResetAll">Сбросить всё</sys:String>
+    <sys:String x:Key="Str_Dlg_DspTitle">Параметры звука (DSP)</sys:String>
+    <sys:String x:Key="Str_Dlg_TrimHeader">Неразрушающая обрезка (секунды, 0 в конце = весь трек)</sys:String>
+    <sys:String x:Key="Str_Dlg_TrimStart">Начало (с):</sys:String>
+    <sys:String x:Key="Str_Dlg_TrimEnd">Конец (с):</sys:String>
+    <sys:String x:Key="Str_Dlg_FadeHeader">Плавное нарастание и затухание (миллисекунды)</sys:String>
+    <sys:String x:Key="Str_Dlg_FadeIn">Fade-In (мс):</sys:String>
+    <sys:String x:Key="Str_Dlg_FadeOut">Fade-Out (мс):</sys:String>
+    <sys:String x:Key="Str_Dlg_Speed">Скорость / Pitch:</sys:String>
+    <sys:String x:Key="Str_Dlg_Norm">Нормализация:</sys:String>
+    <sys:String x:Key="Str_Dlg_NormAutoActive">Автоподгон по дБ активен (ручная не требуется)</sys:String>
+    <sys:String x:Key="Str_Dlg_NormOriginal">1.00x (оригинал)</sys:String>
+    <sys:String x:Key="Str_Dlg_Auto">Авто</sys:String>
+    <sys:String x:Key="Str_Dlg_Reset">Сброс</sys:String>
+    <sys:String x:Key="Str_Dlg_HoldToPlay">Hold-to-Play (звук играет, пока зажата клавиша)</sys:String>
+    <sys:String x:Key="Str_Dlg_HkTitle">Назначение горячей клавиши</sys:String>
+    <sys:String x:Key="Str_Dlg_HkPrompt">Нажмите клавишу, комбинацию или кнопку мыши (СКМ / M4 / M5)...</sys:String>
+    <sys:String x:Key="Str_Dlg_HkClear">Удалить клавишу</sys:String>
+    <sys:String x:Key="Str_Dlg_InputTitle">Ввод значения</sys:String>
+
+    <!-- Tray Menu -->
+    <sys:String x:Key="Str_Tray_Open">Открыть SoundDeck</sys:String>
+    <sys:String x:Key="Str_Tray_Pause">Пауза</sys:String>
+    <sys:String x:Key="Str_Tray_Resume">Продолжить воспроизведение</sys:String>
+    <sys:String x:Key="Str_Tray_StopAll">Остановить все звуки (Stop All)</sys:String>
+    <sys:String x:Key="Str_Tray_MicOut">Передавать звуки в микрофон</sys:String>
+    <sys:String x:Key="Str_Tray_Mute">Mute микрофона</sys:String>
+    <sys:String x:Key="Str_Tray_Exit">Выход</sys:String>
+    <sys:String x:Key="Str_Unit_Db">дБ</sys:String>
+    <sys:String x:Key="Str_Unit_Ms">мс</sys:String>
+    <sys:String x:Key="Str_Unit_Off">Выкл</sys:String>
+</ResourceDictionary>
