@@ -4,9 +4,9 @@
 
 **Лёгкий открытый студийный саундборд для Windows с прямым выводом звука в микрофон (APO)**
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows)](https://github.com/goraidavid58-oss/SoundDeck)
-[![Size](https://img.shields.io/badge/Size-~1%20MB%20Portable-10B981?style=flat-square)](https://github.com/goraidavid58-oss/SoundDeck/releases)
-[![Languages](https://img.shields.io/badge/UI-RU%20%7C%20EN%20%7C%20UA-38BDF8?style=flat-square)](https://github.com/goraidavid58-oss/SoundDeck)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows)](https://github.com/walone-dev/SoundDeck)
+[![Size](https://img.shields.io/badge/Size-~1%20MB%20Portable-10B981?style=flat-square)](https://github.com/walone-dev/SoundDeck/releases)
+[![Languages](https://img.shields.io/badge/UI-RU%20%7C%20EN%20%7C%20UA-38BDF8?style=flat-square)](https://github.com/walone-dev/SoundDeck)
 [![License](https://img.shields.io/badge/License-MIT-5B7CFA?style=flat-square)](LICENSE)
 
 [English](README.md) | **Русский**
@@ -47,7 +47,7 @@ SoundDeck — бесплатный open-source аналог Soundpad весом 
 
 ## 🚀 Скачать и запустить
 
-1. Скачайте свежий архив `SoundDeck-*-win-x64.zip` из раздела [**Releases**](https://github.com/goraidavid58-oss/SoundDeck/releases).
+1. Скачайте свежий архив `SoundDeck-*-win-x64.zip` из раздела [**Releases**](https://github.com/walone-dev/SoundDeck/releases).
 2. **Распакуйте** архив в постоянную папку (например, `C:\SoundDeck\`).
 3. Запустите `SoundDeck.exe`.
    > **Про Windows SmartScreen:** так как у open-source проекта нет платной цифровой подписи, Windows может показать синее предупреждение. Нажмите **«Подробнее» → «Выполнить в любом случае»** (релизные архивы собираются автоматически серверами GitHub прямо из этого открытого кода).

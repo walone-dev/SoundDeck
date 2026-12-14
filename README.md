@@ -4,9 +4,9 @@
 
 **Lightweight, open-source Studio Soundboard for Windows with Direct Microphone APO Injection**
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows)](https://github.com/goraidavid58-oss/SoundDeck)
-[![Size](https://img.shields.io/badge/Size-~1%20MB%20Portable-10B981?style=flat-square)](https://github.com/goraidavid58-oss/SoundDeck/releases)
-[![Languages](https://img.shields.io/badge/UI-EN%20%7C%20RU%20%7C%20UA-38BDF8?style=flat-square)](https://github.com/goraidavid58-oss/SoundDeck)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows)](https://github.com/walone-dev/SoundDeck)
+[![Size](https://img.shields.io/badge/Size-~1%20MB%20Portable-10B981?style=flat-square)](https://github.com/walone-dev/SoundDeck/releases)
+[![Languages](https://img.shields.io/badge/UI-EN%20%7C%20RU%20%7C%20UA-38BDF8?style=flat-square)](https://github.com/walone-dev/SoundDeck)
 [![License](https://img.shields.io/badge/License-MIT-5B7CFA?style=flat-square)](LICENSE)
 
 **English** | [Русский](README.ru.md)
@@ -47,7 +47,7 @@ SoundDeck is a free, zero-bloat (~1 MB!) Soundpad alternative built from scratch
 
 ## 🚀 Download & Quick Start
 
-1. Download the latest `SoundDeck-*-win-x64.zip` from [**Releases**](https://github.com/goraidavid58-oss/SoundDeck/releases).
+1. Download the latest `SoundDeck-*-win-x64.zip` from [**Releases**](https://github.com/walone-dev/SoundDeck/releases).
 2. **Extract** the archive to a permanent folder (e.g. `C:\SoundDeck\`).
 3. Launch `SoundDeck.exe`.
    > **Note on Windows SmartScreen:** Since this open-source project is not signed with a paid EV certificate, Windows may show *"Windows protected your PC"*. Click **More info → Run anyway** (all release ZIPs are compiled transparently by GitHub Actions from this repository).
